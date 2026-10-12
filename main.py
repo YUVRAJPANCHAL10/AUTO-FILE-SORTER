@@ -1,13 +1,3 @@
-# ok i will give you cold code:
-# first we import os
-# then shutil.mov()
-# then we need to add path to downloads folder
-# then we need to make some folders for each sorting 
-# but this needs to happen only once so i think we need to make it manually
-# then we write dictoinaries
-# keys : list of extensions
-# then we need to make an identifier which identifies file type and matches it to the key
-# and then atlast we need to move the file extension to its folder
 import os
 import shutil
 download_folder = r"C:\Users\ADMIN\Downloads"
